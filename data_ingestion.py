@@ -42,6 +42,3 @@ for file in csv_files:
         output_path = os.path.join("data/processed", file)
         df.to_csv(output_path, index=False)
 
-git add .
-git commit -m "Completed Day 1 - Project setup and data ingestion"
-git push
